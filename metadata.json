@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Pastel Planner \u0026 AI Companion",
+  "description": "A cute pastel-themed productivity tracker with an interactive calendar, habit builder, custom profile page, and an AI planner that schedules optimal timetables to smash deadlines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
